@@ -66,6 +66,45 @@ body { margin: 0; }
 }
 .fick-note.adherence { background: #fbeaf2; border-color: #efc3d8; color: #6b1a43; }
 .fick-note.ux { background: #e8f2f7; border-color: #bcd8e6; color: #173f52; }
+.fick-note.gpt { background: #e9f6f1; border-color: #bfe3d4; color: #0f4a37; }
+
+/* source switch: Gemini vs ChatGPT */
+.source-tabs {
+  display: flex; gap: 4px; margin: 14px 0 6px; padding: 4px;
+  background: #e8e4dc; border-radius: 12px;
+}
+.source-btn {
+  flex: 1; padding: 10px; border: none; border-radius: 9px; background: transparent;
+  font-size: 0.95rem; font-weight: 600; color: var(--muted); cursor: pointer;
+}
+.source-btn.active { background: #fff; color: var(--ink); box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1); }
+
+.model-tabs { display: flex; gap: 10px; margin: 12px 0 6px; }
+.model-btn {
+  flex: 1; padding: 14px 20px; border-radius: 12px; border: 2px solid #d4cfc5; background: #fff;
+  font-size: 1.1rem; font-weight: 700; color: var(--muted); cursor: pointer;
+}
+.model-btn.gemini.active { background: #4285f4; border-color: #4285f4; color: #fff; }
+.model-btn.chatgpt.active { background: #10a37f; border-color: #10a37f; color: #fff; }
+
+.scenario-tabs { flex-wrap: wrap; }
+.scenario-tabs .recipe-btn { flex: 1 1 18%; }
+.cond-btn.support_only { border-color: var(--pacing); }
+.cond-btn.support_only.active { background: var(--pacing); color: #fff; }
+
+.cond-tabs.gpt { grid-template-columns: repeat(4, 1fr); }
+.cond-btn.combined_separated { border-color: #3b6fb6; }
+.cond-btn.combined_separated.active { background: #3b6fb6; color: #fff; }
+
+.avatar.gpt { background: #10a37f; }
+
+.badges { display: flex; gap: 6px; margin: 4px 4px 0; }
+.badge {
+  font-size: 0.7rem; padding: 2px 8px; border-radius: 999px; font-weight: 600;
+}
+.badge.pass { background: #e3f4ea; color: #1f6b3f; }
+.badge.fail { background: #fbe4e1; color: #9b2c1e; }
+.badge.neutral { background: #ececf0; color: #4a4f57; }
 .fick-example { margin-top: 4px; }
 
 .phone {
